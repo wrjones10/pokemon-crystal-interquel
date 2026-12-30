@@ -69,4 +69,12 @@ BTTrainerClassGenders:
 	db FEMALE ; BERTHA
 	db MALE   ; OFFICER
 	db FEMALE ; GRUNTF
-	assert_table_length NUM_TRAINER_CLASSES - 2 ; exclude MYSTICALMAN and PALLET_RIVAL
+	db MALE ; MYSTICALMAN
+	db MALE ; PALLET_RIVAL
+	db MALE ; ENGINEER
+	db MALE ; CUE_BALL
+	db MALE ; GAMBLER
+	db MALE ; ROCKER
+	db MALE ; TAMER
+	db FEMALE ; CHANNELER
+	assert_table_length NUM_TRAINER_CLASSES

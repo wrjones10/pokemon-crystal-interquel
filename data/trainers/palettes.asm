@@ -78,4 +78,10 @@ INCBIN "gfx/trainers/grunt_f.gbcpal", middle_colors
 INCBIN "gfx/trainers/mysticalman.gbcpal", middle_colors
 
 INCBIN "gfx/trainers/blue.gbcpal", middle_colors ; PALLET_RIVAL
+INCBIN "gfx/trainers/engineer.gbcpal", middle_colors ; ENGINEER
+INCBIN "gfx/trainers/cue_ball.gbcpal", middle_colors ; CUE_BALL
+INCBIN "gfx/trainers/gambler.gbcpal", middle_colors ; GAMBLER
+INCBIN "gfx/trainers/rocker.gbcpal", middle_colors ; ROCKER
+INCBIN "gfx/trainers/tamer.gbcpal", middle_colors ; TAMER
+INCBIN "gfx/trainers/channeler.gbcpal", middle_colors ; CHANNELER
 	assert_table_length NUM_TRAINER_CLASSES + 1

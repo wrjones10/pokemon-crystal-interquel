@@ -71,4 +71,10 @@ TrainerPicPointers::
 	dba_pic GruntfPic
 	dba_pic MysticalmanPic
 	dba_pic BluePic ; PALLET_RIVAL
+	dba_pic EngineerPic
+	dba_pic CueBallPic
+	dba_pic GamblerPic
+	dba_pic RockerPic
+	dba_pic TamerPic
+	dba_pic ChannelerPic
 	assert_table_length NUM_TRAINER_CLASSES

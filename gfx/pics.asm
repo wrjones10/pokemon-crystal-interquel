@@ -709,6 +709,15 @@ UnownIBackpic:       INCBIN "gfx/pokemon/unown_i/back.2bpp.lz"
 UnownRBackpic:       INCBIN "gfx/pokemon/unown_r/back.2bpp.lz"
 
 
+; Original Yellow trainer portraits, using Crystal's compression and tile order.
+EngineerPic: INCBIN "gfx/trainers/engineer.2bpp.lz"
+CueBallPic: INCBIN "gfx/trainers/cue_ball.2bpp.lz"
+GamblerPic: INCBIN "gfx/trainers/gambler.2bpp.lz"
+RockerPic: INCBIN "gfx/trainers/rocker.2bpp.lz"
+TamerPic: INCBIN "gfx/trainers/tamer.2bpp.lz"
+ChannelerPic: INCBIN "gfx/trainers/channeler.2bpp.lz"
+
+
 SECTION "Pics 19", ROMX
 
 ; Seems to be an accidental copy of the previous bank

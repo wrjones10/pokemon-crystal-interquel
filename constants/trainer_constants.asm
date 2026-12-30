@@ -754,4 +754,22 @@ DEF KRIS EQU __trainer_class__
 	const PALLET_RIVAL_CERULEAN_CHARMANDER
 	const PALLET_RIVAL_CERULEAN_SQUIRTLE
 
+	trainerclass ENGINEER ; 45
+	const ENGINEER_PLACEHOLDER
+
+	trainerclass CUE_BALL ; 46
+	const CUE_BALL_PLACEHOLDER
+
+	trainerclass GAMBLER ; 47
+	const GAMBLER_PLACEHOLDER
+
+	trainerclass ROCKER ; 48
+	const ROCKER_PLACEHOLDER
+
+	trainerclass TAMER ; 49
+	const TAMER_PLACEHOLDER
+
+	trainerclass CHANNELER ; 4a
+	const CHANNELER_PLACEHOLDER
+
 DEF NUM_TRAINER_CLASSES EQU __trainer_class__ - 1

@@ -4,7 +4,7 @@ This is the master record of player-facing changes from the original Pokémon
 Crystal ROM. It describes the current game, including changes that supersede
 earlier behavior, rather than listing every development revision.
 
-Last updated: October 21, 2026.
+Last updated: December 29, 2026.
 
 ## Opening and starting location
 
@@ -536,3 +536,21 @@ See [Cerulean rival notes](cerulean-rival.md) for implementation and validation.
   `BlueRematch` in the same file, unused and preserved for future use.
 - Existing trainer and victory-flag IDs are retained. A save with the Earth
   Badge already earned will treat Bertha's initial battle as completed.
+
+
+## Yellow trainer classes prepared for future use
+
+- Engineer, Cue Ball, Gambler, Rocker, Tamer, and Channeler are available as
+  separate trainer classes. No existing trainer, party, map placement, or
+  encounter is replaced, and these classes are not added to the Battle Tower.
+- Their original Yellow battle portraits are retained, with grayscale palettes.
+  Existing Crystal sprites serve as overworld defaults; no new overworld art
+  is added. Channeler is female; the other five classes are male.
+- Each class has an independently editable level-5 placeholder party at the end
+  of `data/trainers/parties.asm`, selected by `<CLASS>_PLACEHOLDER` (for example,
+  `ENGINEER_PLACEHOLDER` or `CUE_BALL_PLACEHOLDER`).
+- Initial settings use Crystal's `AI_BASIC | AI_SETUP`, no usable battle items,
+  and Yellow's class-specific prize-money multipliers. These can be tuned later.
+- Class IDs are appended after the Pallet rival; existing IDs and saves retain
+  their layouts. The portrait-pointer table is relocated to free trainer-bank
+  space; no engine code changes are required.

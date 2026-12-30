@@ -72,6 +72,12 @@ TrainerEncounterMusic::
 	db MUSIC_ROCKET_ENCOUNTER      ; gruntf
 	db MUSIC_HIKER_ENCOUNTER       ; mysticalman
 	db MUSIC_RIVAL_ENCOUNTER     ; pallet_rival
+	db MUSIC_HIKER_ENCOUNTER ; engineer
+	db MUSIC_HIKER_ENCOUNTER ; cue_ball
+	db MUSIC_HIKER_ENCOUNTER ; gambler
+	db MUSIC_YOUNGSTER_ENCOUNTER ; rocker
+	db MUSIC_YOUNGSTER_ENCOUNTER ; tamer
+	db MUSIC_SAGE_ENCOUNTER ; channeler
 	assert_table_length NUM_TRAINER_CLASSES + 1
 	db MUSIC_HIKER_ENCOUNTER       ; unused
 	db MUSIC_HIKER_ENCOUNTER       ; unused

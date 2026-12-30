@@ -71,4 +71,10 @@ TrainerClassDVs:
 	dn  7, 14, 10,  8 ; GRUNTF
 	dn  9,  8,  8,  8 ; MYSTICALMAN
 	dn  9,  8,  8,  8 ; PALLET_RIVAL
+	dn  9,  8,  8,  8 ; ENGINEER
+	dn  9,  8,  8,  8 ; CUE_BALL
+	dn  9,  8,  8,  8 ; GAMBLER
+	dn  9,  8,  8,  8 ; ROCKER
+	dn  9,  8,  8,  8 ; TAMER
+	dn  7,  8,  8,  8 ; CHANNELER
 	assert_table_length NUM_TRAINER_CLASSES

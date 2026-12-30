@@ -410,4 +410,41 @@ TrainerClassAttributes:
 	dw AI_BASIC | AI_SETUP
 	dw CONTEXT_USE | SWITCH_SOMETIMES
 
+
+; Engineer (Yellow class, Crystal-native default AI)
+	db NO_ITEM, NO_ITEM ; items
+	db 50 ; Yellow base reward
+	dw AI_BASIC | AI_SETUP
+	dw CONTEXT_USE | SWITCH_SOMETIMES
+
+; CueBall (Yellow class, Crystal-native default AI)
+	db NO_ITEM, NO_ITEM ; items
+	db 25 ; Yellow base reward
+	dw AI_BASIC | AI_SETUP
+	dw CONTEXT_USE | SWITCH_SOMETIMES
+
+; Gambler (Yellow class, Crystal-native default AI)
+	db NO_ITEM, NO_ITEM ; items
+	db 70 ; Yellow base reward
+	dw AI_BASIC | AI_SETUP
+	dw CONTEXT_USE | SWITCH_SOMETIMES
+
+; Rocker (Yellow class, Crystal-native default AI)
+	db NO_ITEM, NO_ITEM ; items
+	db 25 ; Yellow base reward
+	dw AI_BASIC | AI_SETUP
+	dw CONTEXT_USE | SWITCH_SOMETIMES
+
+; Tamer (Yellow class, Crystal-native default AI)
+	db NO_ITEM, NO_ITEM ; items
+	db 40 ; Yellow base reward
+	dw AI_BASIC | AI_SETUP
+	dw CONTEXT_USE | SWITCH_SOMETIMES
+
+; Channeler (Yellow class, Crystal-native default AI)
+	db NO_ITEM, NO_ITEM ; items
+	db 30 ; Yellow base reward
+	dw AI_BASIC | AI_SETUP
+	dw CONTEXT_USE | SWITCH_SOMETIMES
+
 	assert_table_length NUM_TRAINER_CLASSES

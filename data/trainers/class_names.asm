@@ -69,4 +69,10 @@ TrainerClassNames::
 	li "ROCKET"
 	li "MYSTICALMAN"
 	li "RIVAL" ; PALLET_RIVAL
+	li "ENGINEER"
+	li "CUE BALL"
+	li "GAMBLER"
+	li "ROCKER"
+	li "TAMER"
+	li "CHANNELER"
 	assert_list_length NUM_TRAINER_CLASSES

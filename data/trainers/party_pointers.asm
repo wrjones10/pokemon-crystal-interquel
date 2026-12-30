@@ -71,4 +71,10 @@ TrainerGroups:
 	dw GruntFGroup
 	dw MysticalmanGroup
 	dw PalletRivalGroup
+	dw EngineerGroup
+	dw CueBallGroup
+	dw GamblerGroup
+	dw RockerGroup
+	dw TamerGroup
+	dw ChannelerGroup
 	assert_table_length NUM_TRAINER_CLASSES

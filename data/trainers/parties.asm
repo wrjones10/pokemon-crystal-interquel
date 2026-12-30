@@ -3849,3 +3849,41 @@ PalletRivalGroup:
 	db 16, NIDORINA, NO_ITEM
 	db 15, SQUIRTLE, NO_ITEM
 	db -1 ; end
+
+; Yellow classes reserved for future encounters; no map trainers use these yet.
+
+EngineerGroup:
+	; ENGINEER_PLACEHOLDER: replace this party when adding a trainer.
+	db "ENGINEER@", TRAINERTYPE_NORMAL
+	db 5, MAGNEMITE
+	db -1 ; end
+
+CueBallGroup:
+	; CUE_BALL_PLACEHOLDER: replace this party when adding a trainer.
+	db "CUE BALL@", TRAINERTYPE_NORMAL
+	db 5, MACHOP
+	db -1 ; end
+
+GamblerGroup:
+	; GAMBLER_PLACEHOLDER: replace this party when adding a trainer.
+	db "GAMBLER@", TRAINERTYPE_NORMAL
+	db 5, POLIWAG
+	db -1 ; end
+
+RockerGroup:
+	; ROCKER_PLACEHOLDER: replace this party when adding a trainer.
+	db "ROCKER@", TRAINERTYPE_NORMAL
+	db 5, VOLTORB
+	db -1 ; end
+
+TamerGroup:
+	; TAMER_PLACEHOLDER: replace this party when adding a trainer.
+	db "TAMER@", TRAINERTYPE_NORMAL
+	db 5, SANDSHREW
+	db -1 ; end
+
+ChannelerGroup:
+	; CHANNELER_PLACEHOLDER: replace this party when adding a trainer.
+	db "CHANNELER@", TRAINERTYPE_NORMAL
+	db 5, GASTLY
+	db -1 ; end
